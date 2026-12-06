@@ -2,9 +2,19 @@
 
 **Author:** Tousif Akhand, ICT Student – Software Technology, Swinburne University of Technology Sarawak
 
-A summary of **HazeTrace**, a design concept from our group project (group GT05_3, six members) for finding the source of haze near rural longhouse communities in Sarawak.
+My individual reflection report on **HazeTrace**, an AI-based haze source identification system for Sarawak and the recommended design of our group project (group GT05_3, six members).
 
-> This repository describes a design concept only. There is no code, and the group report is not published here because it includes the work of other members.
+## Reflection report
+
+**[Read the full report (PDF)](report/COS10025-Reflection-Report-Tousif-Akhand.pdf)**
+
+The report has three parts:
+
+- **Part A – Recommended design:** the haze problem in Sarawak, the problem statement and the improved HazeTrace design, including how the AI detects haze and traces its source, the Indigenous knowledge behind the design and its limitations.
+- **Part B – Project reflection:** what worked and what did not in our teamwork, my work in each of the four project phases and my contribution to the group.
+- **Part C – Unit learning outcomes:** a reflection on the six learning outcomes using the STAR structure.
+
+> This public copy leaves out the university cover sheet, my student details, the score table for each member's design and the appendix evidence that shows other people (group chats, meeting minutes and the NREB questionnaire). There is no code; HazeTrace is a design concept.
 
 ---
 
@@ -12,9 +22,9 @@ A summary of **HazeTrace**, a design concept from our group project (group GT05_
 
 HazeTrace is a proposed AI-based haze source identification system. Solar-powered ESP32 sensor nodes measure PM2.5 (PMS5003), carbon monoxide (ZE07-CO), wind speed and direction (anemometer and wind vane) and temperature, humidity and pressure (BME280). The nodes send readings over LoRa to a village gateway, which forwards them over 4G to a cloud server.
 
-On the server, the readings are combined with NASA FIRMS fire hotspots and Himawari satellite data. To begin with, a simple threshold flags unusual readings; furthermore, an LSTM autoencoder looks for anomalies the threshold misses. A NOAA HYSPLIT 72-hour back-trajectory then traces where the polluted air came from, and the nearby hotspots are ranked using wind direction, peatland data and the ratio of CO to PM2.5.
+On the server, the readings are combined with NASA FIRMS fire hotspots and Himawari satellite data. To begin with, faulty readings are removed and PM2.5 is corrected for humidity. An LSTM autoencoder then learns each node's normal daily pattern and flags a haze event when new readings differ sharply from it. Furthermore, a NOAA HYSPLIT 72-hour back-trajectory traces where the polluted air came from. Only hotspots inside this upwind cone are kept and a Random Forest ranks them by distance, wind alignment, peat cover and the ratio of CO to PM2.5. Finally, a drone checks the top-ranked source and each confirmed case is used to retrain the model.
 
-The group chose HazeTrace from our proposed concepts with an average score of 8.83 out of 10.
+HazeTrace was my individual design idea. The group chose it from our proposed concepts with an average score of 8.83 out of 10, the highest in the group.
 
 ## Improvements proposed for the community
 
@@ -31,7 +41,7 @@ Each node was estimated at about RM 650 to RM 1,210. A 10 W solar panel with a 1
 
 ## My contribution
 
-I prepared the Canva and Microsoft templates the group used for its documents and presentation.
+To begin with, HazeTrace itself was my individual design, which I presented first among the design ideas in our final presentation. Furthermore, I prepared the Canva and Microsoft templates the group used for its workshop activities, problem statement and design ideas; three of them are in the report's appendix.
 
 ## What I learned
 
