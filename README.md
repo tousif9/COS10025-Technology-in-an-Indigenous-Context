@@ -14,7 +14,7 @@ The report has three parts:
 - **Part B – Project reflection:** what worked and what did not in our teamwork, my work in each of the four project phases and my contribution to the group.
 - **Part C – Unit learning outcomes:** a reflection on the six learning outcomes using the STAR structure.
 
-> This public copy leaves out the university cover sheet, my student details, the score table for each member's design and the appendix evidence that shows other people (group chats, meeting minutes and the NREB questionnaire). There is no code; HazeTrace is a design concept.
+> This public copy leaves out the university cover sheet, my student details, the score table for each member's design and the appendix evidence that shows other people (group chats, meeting minutes and the NREB questionnaire). There is no code because HazeTrace is a design concept, so the language bar on GitHub shows only Markdown.
 
 ---
 
