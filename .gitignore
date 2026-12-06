@@ -1,0 +1,25 @@
+# Build output and editor folders
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+.claude/
+
+# Office lock files and OS clutter
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Kept out of this public repo on purpose
+*.docx
+*.pptx
+*.zip
+*.7z
+# Group documents and third-party papers stay offline
+*.pdf
