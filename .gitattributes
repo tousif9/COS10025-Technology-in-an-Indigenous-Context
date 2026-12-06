@@ -1,2 +1,2 @@
 # Count the README in the GitHub language bar
-*.md linguist-detectable=true
+*.md linguist-detectable=true linguist-documentation=false
